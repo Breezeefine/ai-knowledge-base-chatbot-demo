@@ -18,6 +18,37 @@ npm run dev
 3. Run `npm run dev`.
 4. Use the StackBlitz preview URL as the live demo link in Upwork.
 
+Public StackBlitz import links open the online IDE by default. Use this link for technical clients who may want to inspect the implementation:
+
+```text
+https://stackblitz.com/github/Breezeefine/ai-knowledge-base-chatbot-demo
+```
+
+For a cleaner preview-first link, use the embed preview form:
+
+```text
+https://stackblitz.com/github/Breezeefine/ai-knowledge-base-chatbot-demo?embed=1&view=preview
+```
+
+For Upwork, screenshots should be the primary proof. A deployed Vercel, Netlify, or GitHub Pages URL is a better "live demo" link than a code editor URL.
+
+## Upwork image assets
+
+Generated upload-ready images are in `upwork-assets/`:
+
+```text
+01-cover-ai-knowledge-base-chatbot.png
+02-knowledge-base-admin-content.png
+03-chat-answer-with-sources.png
+04-mobile-responsive-chat.png
+```
+
+Regenerate them after changing screenshots:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/create-upwork-assets.ps1
+```
+
 ## Demo features
 
 - Business-focused chatbot interface

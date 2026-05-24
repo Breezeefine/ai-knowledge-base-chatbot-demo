@@ -30,7 +30,13 @@ For a cleaner preview-first link, use the embed preview form:
 https://stackblitz.com/github/Breezeefine/ai-knowledge-base-chatbot-demo?embed=1&view=preview
 ```
 
-For Upwork, screenshots should be the primary proof. A deployed Vercel, Netlify, or GitHub Pages URL is a better "live demo" link than a code editor URL.
+For Upwork, screenshots should be the primary proof. Use the GitHub Pages deployment as the main live demo link:
+
+```text
+https://breezeefine.github.io/ai-knowledge-base-chatbot-demo/
+```
+
+StackBlitz and GitHub links are better for technical clients who want to inspect or run the source code.
 
 ## Upwork image assets
 
